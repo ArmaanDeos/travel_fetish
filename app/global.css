@@ -1,0 +1,139 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+@import "swiper/css";
+@import "swiper/css/navigation";
+
+/* === Premium Color Palette === */
+@theme {
+  --color-primary: #0a4e6d;
+  --color-secondary: #e8c547;
+  --color-accent: #d7263d;
+  --color-light: #f8f9fa;
+  --color-dark: #212529;
+  --color-muted: #6c757d;
+  --color-success: #ed702d;
+  --color-warning: #ffc107;
+  --color-info: #17a2b8;
+}
+
+/* === Premium Font Utilities === */
+
+/* Hero Headings */
+.font-hero,
+h1 {
+  font-family: var(--font-bodoni), serif;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+/* Section Headings */
+.font-heading,
+h2,
+h3,
+h4 {
+  font-family: var(--font-dm-serif), serif;
+  font-weight: 400;
+  letter-spacing: 0.3px;
+}
+
+/* Body content */
+.font-body,
+p,
+ul,
+li,
+body {
+  font-family: var(--font-libre), serif;
+  line-height: 1.7;
+  font-weight: 400;
+}
+
+/* UI Elements like buttons, links, inputs */
+.font-ui,
+a,
+button,
+input,
+textarea,
+select {
+  font-family: var(--font-poppins), sans-serif;
+  font-weight: 500;
+}
+
+/* Subtle text and captions */
+.font-subtle,
+.subheading,
+.caption {
+  font-family: var(--font-raleway), sans-serif;
+  font-weight: 300;
+  letter-spacing: 0.2px;
+}
+
+/* Numbers or prices */
+.font-numbers {
+  font-family: var(--font-poppins), sans-serif;
+  font-weight: 600;
+}
+
+/* Better rendering on all OS */
+body {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: var(--color-light);
+  color: var(--color-dark);
+}
+
+/* Color utility classes */
+.bg-primary {
+  background-color: var(--color-primary);
+}
+.bg-secondary {
+  background-color: var(--color-secondary);
+}
+.bg-accent {
+  background-color: var(--color-accent);
+}
+
+.text-primary {
+  color: var(--color-primary);
+}
+.text-secondary {
+  color: var(--color-secondary);
+}
+.text-accent {
+  color: var(--color-accent);
+}
+.text-light {
+  color: var(--color-light);
+}
+.text-dark {
+  color: var(--color-dark);
+}
+.text-muted {
+  color: var(--color-muted);
+}
+.text-success {
+  color: var(--color-success);
+}
+.text-warning {
+  color: var(--color-warning);
+}
+.text-info {
+  color: var(--color-info);
+}
+
+/* Gradient utilities */
+.bg-gradient-air {
+  background: linear-gradient(135deg, var(--color-primary) 0%, #17a2b8 100%);
+}
+.bg-gradient-sunset {
+  background: linear-gradient(
+    135deg,
+    var(--color-accent) 0%,
+    var(--color-secondary) 100%
+  );
+}
+
+/* Animation for interactive elements */
+.transition-smooth {
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
